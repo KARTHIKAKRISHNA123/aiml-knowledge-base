@@ -31,7 +31,12 @@ Every section is numbered like the main repo. Inside a section: `Notes` (read fi
 - [01 - Web Scraping](03_Data_Engineering/Notes/01%20-%20Web%20Scraping.pdf)
 - [02 - Data Visualization Matplotlib](03_Data_Engineering/Notes/02%20-%20Data%20Visualization%20Matplotlib.pdf)
 - [03 - Data Visualization Seaborn](03_Data_Engineering/Notes/03%20-%20Data%20Visualization%20Seaborn.pdf)
-- [04 - SQL Notes Part 2](03_Data_Engineering/Notes/04%20-%20SQL%20Notes%20Part%202.pdf)
+- [04 - SQL Notes by Apna College](03_Data_Engineering/Notes/04%20-%20SQL%20Notes%20by%20Apna%20College.pdf)
+- [05 - SQL Notes Part 2](03_Data_Engineering/Notes/05%20-%20SQL%20Notes%20Part%202.pdf)
+
+**Slides Papers Cheatsheets**
+
+- [SQL Cheat Sheet](03_Data_Engineering/Slides_Papers_Cheatsheets/SQL%20Cheat%20Sheet.pdf)
 
 **Practice Scripts**
 
