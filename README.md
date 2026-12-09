@@ -111,7 +111,7 @@ flowchart LR
 |---|---|---|
 | `01_Python_Foundations` | Python, NumPy, pandas | File operations and JSON lectures, NumPy and pandas notebooks with practice CSVs |
 | `02_Maths_For_ML` | Maths for ML | Calculus, probability, probability distributions, statistics |
-| `03_Data_Engineering` | Data collection, SQL, visualisation | Web scraping with BeautifulSoup, SQL joins and transactions, Matplotlib and Seaborn tutorials |
+| `03_Data_Engineering` | Data collection, SQL, visualisation | Web scraping with BeautifulSoup, SQL joins and transactions (scripts in `_Notes_Ordered`), Matplotlib and Seaborn tutorials |
 | `04_Supervised_ML` | Classical supervised learning | Linear and logistic regression, Lasso, Naive Bayes, KNN, decision trees, SVM (SVC and SVR), random forest, AdaBoost, gradient boosting, XGBoost, voting ensembles, scratch implementations, reference projects |
 | `05_Unsupervised_ML` | Unsupervised learning | K-Means, DBSCAN, hierarchical clustering, PCA, anomaly detection with DBSCAN, Isolation Forest and LOF |
 | `06_Deep_Learning` | Neural networks | Neuron from first principles, ANN classification and regression, PyTorch |
@@ -286,7 +286,6 @@ aiml-knowledge-base/
 ├── 02_Maths_For_ML/            calculus, probability, distributions, statistics
 ├── 03_Data_Engineering/
 │   ├── data_collection/        web scraping with BeautifulSoup
-│   ├── sql/                    joins, transactions, practice queries
 │   └── visualisation/          matplotlib and seaborn tutorials
 ├── 04_Supervised_ML/
 │   ├── 01_Linear_Regression/
@@ -310,7 +309,7 @@ aiml-knowledge-base/
 ├── 12_LLM_APIs/                LLM API notebook
 ├── 13_Flask/                   Flask app: routes, templates, static
 ├── 15_GANs/                    vanilla GAN, DCGAN
-├── course_material/          course slides and papers, by topic
+├── _Notes_Ordered/             notes, slides, assignments and SQL scripts, by section
 ├── projects/                   Git submodules, one per project
 ├── .gitmodules                 submodule registry
 ├── requirements.txt            pinned shared environment
